@@ -66,6 +66,9 @@ export default async function Home({ searchParams }: HomeProps) {
               <Link className="button" href="/stats">
                 Stats
               </Link>
+              <Link className="button" href="/articles">
+                Articles
+              </Link>
             </div>
 
             <div className="grid grid-cols-4 gap-2 border-t border-foreground/12 pt-3 sm:pt-5 sm:max-w-3xl">
@@ -94,9 +97,9 @@ export default async function Home({ searchParams }: HomeProps) {
               <a className="block border-b border-foreground/12 pb-2 transition-colors hover:text-foreground/100" href="https://x.com/behroozreview" target="_blank" rel="noreferrer">
                 Twitter
               </a>
-              <a className="block border-b border-foreground/12 pb-2 transition-colors hover:text-foreground/100" href="https://behroozqa.wordpress.com/" target="_blank" rel="noreferrer">
+              <Link className="block border-b border-foreground/12 pb-2 transition-colors hover:text-foreground/100" href="/articles">
                 Articles
-              </a>
+              </Link>
               <a className="block border-b border-foreground/12 pb-2 transition-colors hover:text-foreground/100" href="https://soundcloud.com/davandeh" target="_blank" rel="noreferrer">
                 Podcast
               </a>
